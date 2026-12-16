@@ -49,6 +49,16 @@ export class HttpProxyEntranceService {
 
 
   /**
+   * 返回当前处于监听状态的设备 ID。
+   */
+  getListeningDeviceIds() {
+    return Array.from(this.httpServerMap.entries())
+      .filter(([, server]) => server.listening)
+      .map(([deviceId]) => deviceId);
+  }
+
+
+  /**
    * 启动单个服务。
    */
   private startSingleServer(deviceId: IDeviceId, restart = false) {

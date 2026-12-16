@@ -39,7 +39,7 @@ const noDotVersion = version.replace(/\./g, '');
 const imageName = `hozeee/${projectName}:${version}`;
 
 // 构建镜像命令  (原始命令 "docker build --pull --rm -f \"Dockerfile\" -t hozeee/${projectName}:$npm_package_version \".\"" )
-const buildCommand = `docker build --pull --rm -f "Dockerfile" -t ${imageName} "."`;
+const buildCommand = `docker build --rm -f "Dockerfile" -t ${imageName} "."`;
 const tagCommand = `docker tag ${imageName} ${localDockerRegistry}/${imageName}`;
 const pushCommand = `docker push ${localDockerRegistry}/${imageName}`;
 

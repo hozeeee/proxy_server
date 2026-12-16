@@ -37,7 +37,7 @@ RUN npm i chii -g
 # 华为: https://mirrors.huaweicloud.com/repository/npm
 # 阿里: https://registry.npmmirror.com
 # 官方: https://registry.npmjs.org
-RUN npm config set registry=https://registry.npm.taobao.org
+# RUN npm config set registry=https://registry.npm.taobao.org
 
 
 # 校验 mihomo GeoIP/GeoSite 数据库是否已拷贝到镜像中
